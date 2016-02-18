@@ -1,0 +1,1 @@
+Card: As a user I want the option choose a deck to play with so that I may play with an English deck of cards or a Spanish deck of cards.
